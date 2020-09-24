@@ -1,4 +1,4 @@
- ### ### ### ### **Different memory technologies**
+### **Different memory technologies**
 
 RAM v. ROM
  
