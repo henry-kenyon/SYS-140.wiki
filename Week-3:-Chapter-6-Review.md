@@ -1,4 +1,4 @@
-** Different memory technologies **
+**Different memory technologies**
 
  How to plan for a memory installation or upgrade
 
