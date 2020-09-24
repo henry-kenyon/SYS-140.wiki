@@ -34,22 +34,22 @@ Process creation & termination
 Provide necessary resources
 Control process progress
 
-Process scheduling
+*Process scheduling
 
 We want to get as much cache as possible
 One core possible
 
-Process switching
+*Process switching
 
 Take it out, and then save the state
 Instruction, register, and then store it
 
-Interrupt/exception handling (traffic)
+*Interrupt/exception handling (traffic)
 
-Support interprocess dialogue
+*Support interprocess dialogue
 Etc……
 
-Processing can be placed into one of five states
+*Processing can be placed into one of five states
 
 Executing: has control of a CPU and is running
 
