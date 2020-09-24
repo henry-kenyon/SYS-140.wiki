@@ -29,25 +29,40 @@ Program exceptions handled by the CPU
 
 * Process management
 To properly manage processes, an OS must
+
 Process creation & termination
 Provide necessary resources
 Control process progress
+
 Process scheduling
+
 We want to get as much cache as possible
 One core possible
+
 Process switching
+
 Take it out, and then save the state
 Instruction, register, and then store it
+
 Interrupt/exception handling (traffic)
+
 Support interprocess dialogue
 Etc……
+
 Processing can be placed into one of five states
+
 Executing: has control of a CPU and is running
+
 Waiting: is ready to run, but needs to wait for a CPU
+
 Blocked: waiting on I/O
+
 Suspended: process can run, but OS chooses not to run it
+
 Ready: Can run, but hasn’t allocated CPU time
+
 Will be moved throughout different states during their execution
+
 * Process implementation
 PCB
 I/O status Information
