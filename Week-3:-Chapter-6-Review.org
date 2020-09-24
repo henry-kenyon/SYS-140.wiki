@@ -1,0 +1,80 @@
+Henry Kenyon
+SYS 140
+Sept. 14th, 2020
+
+Class Notes:
+
+Processes
+
+Journal Question
+
+I need to work on my journal entries, vocab, structure, keywords, and more information. 
+Save important information for later
+Things surprised me 
+New knowledge
+Keywords
+* What is a process?
+   
+Program exceptions handled by the CPU
+
+   Number of resources at startup (required):
+
+      Processor Time
+
+      Memory
+
+      I/O Devices
+
+      Files
+
+* Process management
+To properly manage processes, an OS must
+Process creation & termination
+Provide necessary resources
+Control process progress
+Process scheduling
+We want to get as much cache as possible
+One core possible
+Process switching
+Take it out, and then save the state
+Instruction, register, and then store it
+Interrupt/exception handling (traffic)
+Support interprocess dialogue
+Etc……
+Processing can be placed into one of five states
+Executing: has control of a CPU and is running
+Waiting: is ready to run, but needs to wait for a CPU
+Blocked: waiting on I/O
+Suspended: process can run, but OS chooses not to run it
+Ready: Can run, but hasn’t allocated CPU time
+Will be moved throughout different states during their execution
+* Process implementation
+PCB
+I/O status Information
+Process State
+Process ID
+CPU Register values
+List of Open Files
+* Process scheduling
+Priority in the que
+Increased GPU power
+Maximize Throughput
+Minimize switching time
+Balance utilization v. response time
+Enforce Priorities
+Give preference to processes holding key resources
+Threads
+* RAM VS. ROM
+RAM = Random Access Memory
+ROM = Read-Only Memory
+
+DRAM = Dynamic RAM (the 1s and 0s must be refreshed)
+SRAM - Static RAM (also known as cache memory)
+
+* Memory Physical Packing
+Dual in-line package (DIP) chip // for DRAM
+Single in-line memory modules (SIMM)
+
+
+
+
