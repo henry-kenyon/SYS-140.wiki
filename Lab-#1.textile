@@ -5,7 +5,7 @@
 The lab was answering questions off of the Canvas assignment. We covered decimal, binary, octal, hexadecimal,ASCII, using conversions, and other vocabulary. I did not run into problems that were troubling me during the lab. I additionally, do not have any questions based off of the content on the lab. 
 
 
-Module-2: Lab One
+**Module-2: Lab One**
 
 
 Henry R. Kenyon
