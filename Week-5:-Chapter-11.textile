@@ -83,8 +83,8 @@ If we lose, that sucks
 ** Cons - might not fit, prone to fragmentation, can't adjust region size
 * How does a disk keep track of its free space
 ** A free-space list
-* #1 cause to failure of moving parts
-- Solid-State Drive
+** #1 cause to failure of moving parts
+* Solid-State Drive
 
 
 **Questions/New Knowledge**
