@@ -44,7 +44,7 @@ Instruction, register, and then store it
 * Support interprocess dialogue
 Etc……
 
-* Processing can be placed into one of five states
+**Processing can be placed into one of five states**
 
 ** Executing: has control of a CPU and is running
 ** Waiting: is ready to run, but needs to wait for a CPU
@@ -54,14 +54,14 @@ Etc……
 
 (Will be moved throughout different states during their execution)
 
-* Process implementation
+**Process implementation**
 PCB
 I/O status Information
 Process State
 Process ID
 CPU Register values
 List of Open Files
-* Process scheduling
+**Process scheduling**
 Priority in the que
 Increased GPU power
 Maximize Throughput
@@ -70,14 +70,13 @@ Balance utilization v. response time
 Enforce Priorities
 Give preference to processes holding key resources
 Threads
-* RAM VS. ROM
+**RAM VS. ROM**
 RAM = Random Access Memory
 ROM = Read-Only Memory
-
 DRAM = Dynamic RAM (the 1s and 0s must be refreshed)
 SRAM - Static RAM (also known as cache memory)
 
-* Memory Physical Packing
+**Memory Physical Packing**
 Dual in-line package (DIP) chip // for DRAM
 Single in-line memory modules (SIMM)
 
