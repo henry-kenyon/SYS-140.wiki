@@ -1,6 +1,6 @@
-                                                               SYS 140 – Week 4 Lab 
+SYS 140 – Week 4 Lab 
 
 Henry R Kenyon
 SYS 140
-Chapter 3 Lab
-Sept, 22nd, 2020
+Chapter 4 Lab
+Sept. 22nd, 2020
