@@ -15,17 +15,12 @@ New knowledge
 Keywords
 * What is a process?
    
-Program exceptions handled by the CPU
-
-   Number of resources at startup (required):
-
-      Processor Time
-
-      Memory
-
-      I/O Devices
-
-      Files
+*Program exceptions handled by the CPU
+Number of resources at startup (required):
+** Processor Time
+** Memory
+** I/O Devices
+** Files
 
 * Process management
 To properly manage processes, an OS must
@@ -51,17 +46,13 @@ Etc……
 
 * Processing can be placed into one of five states
 
-Executing: has control of a CPU and is running
+** Executing: has control of a CPU and is running
+** Waiting: is ready to run, but needs to wait for a CPU
+** Blocked: waiting on I/O
+** Suspended: process can run, but OS chooses not to run it
+** Ready: Can run, but hasn’t allocated CPU time
 
-Waiting: is ready to run, but needs to wait for a CPU
-
-Blocked: waiting on I/O
-
-Suspended: process can run, but OS chooses not to run it
-
-Ready: Can run, but hasn’t allocated CPU time
-
-* Will be moved throughout different states during their execution
+(Will be moved throughout different states during their execution)
 
 * Process implementation
 PCB
