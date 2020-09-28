@@ -1,0 +1,93 @@
+Henry R. Kenyon
+SYS 140-51
+David Ginter
+Sept. 28th, 2020
+
+**Summary**
+
+-We are focusing this week on File & Data Storage. 
+-There is a Chapter 11 reading that is due on the following Wednesday. 
+
+**In-Class Notes**
+
+- File and Secondary Storage
+* Programs need to be in main memory to be executed
+* Ideally should be there all the time
+* Need to share the memory and wait in the quote
+* Main memory can be violent 
+* When the computer is off, the data goes away
+* Do not save things you want to get to later in there
+
+- Secondary Storage
+* Longer-term memory
+* Disks are the primary source of secondary storage 
+
+- Hard Drive Interfaces
+
+* Integrated Drive Electronics 
+** Pata supports 2 devices 
+** SATA is faster, can be hot-swapped (10x faster)
+
+* Small Computer System Interface (SCSI)
+** Point-to-point
+
+- Disk Terminology
+* Read/Write Head (transfers data to and from the disk)
+** Uses electrical currents to do so-the head never touches the surface
+** Read
+*** Ele. signals transfers the data, which gets converted to a digital signal 
+** Write
+*** From head and inscribes 1 or 0 in the proper memory location
+* Track (each platter is a track)
+* Sector (smallest chunk of r/w)
+* Platter (disk on drive)
+* Surfaces (top or bottom of platter)
+* Cylinder (set of drives)
+
+- Disk Performance
+* Two Primary Components
+** Access Time
+*** Seek Time
+**** Time to move the read/write head into position
+*** Latency Time
+**** Platter to spin into position
+** Disk Bandwidth
+*** Transfer Time
+**** Time required to transfer the data from secondary to primary
+
+- Secondary Storage
+* Hard disks have to deal with memory management
+* Instead of pages, they use blocks when making space
+** Blocks are multiple disk sectors
+* Data is said to be fragmented
+* If they're too big = waste space
+* if too small, more work for the disk
+** Methods:
+*** Contiguous
+*** Chained/Linked-list
+**** Random
+**** Chained in a linked-list
+**** Dangerous
+*** Indexed
+**** Index Block (to other files)
+Easy to use
+No fragmentation
+If we lose, that sucks 
+* Contiguous Memory Allocation
+** Each file 
+** How do we choose where to put the file?
+*** First Fit
+*** Fits it best
+*** Biggest space
+** Pro - easy access
+** Cons - might not fit, prone to fragmentation, can't adjust region size
+* How does a disk keep track of its free space
+** A free-space list
+* #1 cause to failure of moving parts
+- Solid-State Drive
+
+
+**Questions/New Knowledge**
+
+**Chapter 11 Notes**
+
