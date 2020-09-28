@@ -1,0 +1,87 @@
+SYS 140 – Week 3 Lab 
+Henry R Kenyon
+SYS 140
+Chapter 3 Lab
+Sept, 22nd, 2020
+ 
+Objective:
+ 
+To obtain some basic knowledge of various types of processors used in computers, mobile devices, and laptops.  Being able to compare and contrast these processors is important.  Processors in devices are rapidly changing.
+Assignment Purpose:
+Around Week 6, you will have to create a quote for a computer and select the components.  Then you will need to explain why you chose those components based on how you use the computer.  This assignment and subsequent assignments are preparing you for that comprehensive assignment.
+Questions:
+For each question, provide the source where you found the information. YOU WILL NOT RECEIVE CREDIT FOR ANY QUESTIONS THAT DO NOT PROVIDE THEIR SOURCE. 
+Check the processor that is in your mobile device (e.g. mobile phone or tablet).  If you don’t have a mobile device, then locate a mobile phone or tablet online and respond to the questions below
+iPhone 11 Plus Pro
+
+What type of processor does it use? (1 point)
+Apple A13 Bionic w/ 3rd Gen. Neural Engine
+What are some features of the processor for your device? (2 points)
+Hexa-Core 
+Dual Sim
+Tri-Camera Support
+4GB RAM
+2.66 GHz
+One Trillion 8-bit operations a second
+Faster Image Processing 
+
+Locate another model of a mobile device you chose online.  Respond to the same questions as above:
+iPhone 8 PLus
+ 
+c. What type of processor does it use? (1 point)
+Apple A11 Bionic w/ Neural Engine
+ 
+d. What are some features of the processor for the device? (2 points)
+3GB RAM
+Hexa-Core
+2.39 GHz 
+The process of this is called Monsoon 
+New Image processing
+ 
+Source(s) Used:
+ 
+
+NDTV Gadgets 360. “IPhone 11 Pro Price in India, Specifications, Comparison (23rd September 2020).” Accessed September 22, 2020. https://gadgets.ndtv.com/apple-iphone-11-pro-price-in-india-91112.
+
+“Apple A13.” In Wikipedia, September 17, 2020. https://en.wikipedia.org/w/index.php?title=Apple_A13&oldid=978916549.
+“Apple A11.” In Wikipedia, August 28, 2020. https://en.wikipedia.org/w/index.php?title=Apple_A11&oldid=975413125.
+
+
+ Based on your device, what features in your processor or the other device you found are advantageous.  For example, if you found features in your processor that were better than the other device, explain why.  If you found features in the other processor that would be beneficial based on how you use your device, explain it.  Select two or three features. (2 points)
+
+I found that the new A13 Bionic chip is faster and can process more information than the previous chip in Apple devices: The A11. I find that since the A13 Bionic chip has 4GBs of RAM and has a max clock speed of 2.66GHz; it will allow the user to process more information at once. The A13 Bionic chip has a 16.39% faster CPU. The A13 Bionic chip 3nm smaller semiconductor size. 
+ 
+Source(s) Used:
+
+VERSUS. “Apple A11 Bionic vs Apple A13 Bionic: What Is the Difference?” Accessed September 22, 2020. https://versus.com/en/apple-a11-bionic-vs-apple-a13-bionic.
+
+ 
+ Investigate AMD and Intel Processors. Provide some relevant information on what you found (speed, cores, cache, name, etc.).  Select two of the available processor models to describe. (2 points per processor model)
+AMD Ryzen™ Threadripper™ 3990X
+64 cores
+L3 - 256mb cache
+L2 - 32mb
+L1 - 4mb
+Base Clock: 2.9GHz
+Max Boost Clock: 4.3GHz
+Intel® Core™ i9-10900 Processor
+10 Cores
+20mb of Intel Smart Cache 
+Base clock: 2.80GHz
+Intel Thermal Velocity Boost: 5.20GHz
+20 Threads
+
+What are the basic differences between INTEL’s I5, I7, and I9 processors? (3 points)
+The i5 6 cores while the i7/i9 both have 8 cores. Something that is noticeable that as the generations go up. There are more threads added to the processors which allows the amount of GHz' go up. The more threads, the more a user is going to be able to process at once. Furthermore, between the i7 and the i9 it is noticeable to see that the threads doubled in quantity. This allowed the processor to allocate clock speeds up .10 more.
+
+Source(s) Used: 
+
+“AMD RyzenTM ThreadripperTM 3990X Processor.” Accessed September 23, 2020. https://www.amd.com/en/products/cpu/amd-ryzen-threadripper-3990x.
+Intel. “Intel® CoreTM I9-10900 Processor.” Accessed September 23, 2020. https://www.intel.com/content/www/us/en/products/processors/core/i9-processors/i9-10900.html.
+PCGuide. “I3 vs I5 vs I7 vs I9: Which Intel Processor Is Best for You?,” June 2, 2019. https://www.pcguide.com/tips/intel-core-i3-vs-i5-vs-i7-vs-i9/.
+
+
+
+Submit your typed lab to the appropriate assignment submission area. Make sure you provide your sources of information.
+
+
