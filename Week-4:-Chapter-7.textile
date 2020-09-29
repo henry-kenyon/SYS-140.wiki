@@ -4,30 +4,58 @@ David Ginter
 Spet. 28th, 2020
 
 **Summary:**
+
+This week we are focusing on storage types, drives, and different types of hard drives: and their functions.
 **In-Class Notes:**
 **Reading Journal:**
+
 - PATA
 * Supports only 2 devices
 * Thicker cable 
 * Type of ATA
 * 40-pin IDE cable
+
 - SATA
+
 * Laptops
 * PCs
 * Smaller cable
 * More devices that PATA
+
 - SSD
+
 * Drives that use DRAM or flash memory
 * Eliminate the possibility of part failure
 * Little heat
 * Secure
 * Quiet
 * Tablets and Phones
+
 - SSHD
+
+* Solid State Hybrid Drive
+* Some traditional parts mixed with flash
+* Flash
+** Most recent data/something that is accessed a lot
+* Mechanic
+** Only pulled if it is being requested and the files are not located in the flash memory.
+
 - Install/Configure, also RAID
+* Reading from and writing to multiple hard drives
+* BIOS/UEFI
+* The files can be split into different hard drives and be read
+* usually hot swappable but, should refer to computer guide
+* You could lose data
+
 - Fixing
+* Troubleshoot using Windows Support Applications 
+* Disk Cleanup
+* Defragmentation
+
 - Creating
 - Create/Troubleshoot RAID
+* Petitioner
+
 - Usage of Windows Storage Spaces
 - Phone Communications
 ***
