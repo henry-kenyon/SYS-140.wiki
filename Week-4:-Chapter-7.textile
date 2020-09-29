@@ -4,6 +4,32 @@ David Ginter
 Spet. 28th, 2020
 
 **Summary:**
-**In-Class Notes**
-**Reading Journal**
-**Questions/New Knowledge**
+**In-Class Notes:**
+**Reading Journal:**
+- PATA
+* Supports only 2 devices
+* Thicker cable 
+* Type of ATA
+* 40-pin IDE cable
+- SATA
+* Laptops
+* PCs
+* Smaller cable
+* More devices that PATA
+- SSD
+* Drives that use DRAM or flash memory
+* Eliminate the possibility of part failure
+* Little heat
+* Secure
+* Quiet
+* Tablets and Phones
+- SSHD
+- Install/Configure, also RAID
+- Fixing
+- Creating
+- Create/Troubleshoot RAID
+- Usage of Windows Storage Spaces
+- Phone Communications
+***
+
+**Questions/New Knowledge:**
