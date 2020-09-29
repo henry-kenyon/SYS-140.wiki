@@ -6,7 +6,7 @@ Spet. 28th, 2020
 **Summary:**
 
 This week we are focusing on storage types, drives, and different types of hard drives: and their functions.
-**In-Class Notes:**
+
 **Reading Journal:**
 
 - PATA
@@ -51,13 +51,37 @@ This week we are focusing on storage types, drives, and different types of hard 
 * Troubleshoot using Windows Support Applications 
 * Disk Cleanup
 * Defragmentation
+* Check drive type
+* Check connections
+* Loud clicking
+* Read/write errors
+* Follow procedures 
 
-- Creating
 - Create/Troubleshoot RAID
+
 * Petitioner
+* Multiple Hard Drives
+* Larger storage areas
+* Can be broken up
+* Fragmentation could occur
 
 - Usage of Windows Storage Spaces
-- Phone Communications
-***
+
+* Combines drives for a flexible storage option
+* Storage pool
+** Storage Space
+* You can create and delete old storage spaces and put that space back into the storage pool.
+
+- Phone Communication Skills
+
+* You only have your words to use
+* Make sure to explain concepts in a way that someone who is not as familiar with technology as you can understand
+* Respect the person you are talking to 
+* Have good listening skills
+* Good body language 
+* Good tone
+* Empathy 
 
 **Questions/New Knowledge:**
+
+None, that I can think of at the moment. I really liked this chapter!
