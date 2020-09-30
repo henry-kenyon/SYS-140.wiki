@@ -42,7 +42,8 @@ Sept. 28th, 2020
 * Sector (smallest chunk of r/w)
 * Platter (disk on drive)
 * Surfaces (top or bottom of platter)
-* Cylinder (set of drives)
+* Cylinder (set of drives) 
+* There is a lot of important information within this section.
 
 - Disk Performance
 * Two Primary Components
