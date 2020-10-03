@@ -6,7 +6,7 @@ Lab #3
 Sept. 22nd, 2020
 
 SUBMISSION: Take a screenshot that shows the Firefox process in the list. 
-**()**
+**("Google Docs. w/ Images":https://docs.google.com/document/d/1Qmd-wwLSXhjZZ2rAYxwDOCAhndWm-LIcJInBpw5THAE/edit?usp=sharing)**
 
 Annotate this screenshot to highlight the Firefox process’s memory address. (2 points)  
 
