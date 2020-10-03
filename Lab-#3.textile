@@ -5,8 +5,8 @@ SYS 140
 Lab #3
 Sept. 22nd, 2020
 
-SUBMISSION: Take a screenshot that show the Firefox process in list. 
-**(on canvas)**
+SUBMISSION: Take a screenshot that shows the Firefox process in the list. 
+**()**
 
 Annotate this screenshot to highlight the Firefox process’s memory address. (2 points)  
 
@@ -18,4 +18,5 @@ SUBMISSION: Answer the following question: What is the Process ID for Firefox? (
 
 **- The process id# for Firefox is 3276**
 
-**Summary:** The lab was looking into the program volatility and what programs it can run. We were able to dump passwords from Fireofx  
+**Summary:** The lab was looking into the program volatility and what functions it can run. We were able to dump passwords from Firefox using the command prompt. It gave me the insight that I should also be careful on what I leave on a workstation. I should always restart my computer after I am done my work.   
+
