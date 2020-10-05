@@ -1,0 +1,21 @@
+Henry R. Kenyon
+SYS 140-51
+David Ginter
+Sept. 28th, 2020
+
+**Summary**
+
+
+**In-Class Notes**
+
+ - Hard Drive Data Management 
+* Hard Drives have to deal with memory management 
+** Magnetic platter
+** Memory addresses
+** Use blocks when allocating space
+*** Sectors of the smallest things you can r/w
+**** Bundle them (16/32/64)
+* Fragmented
+** Files are split across blocks 
+
+**Questions/New Knowledge**
