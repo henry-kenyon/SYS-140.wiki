@@ -1,0 +1,114 @@
+SYS 140 – Chapter 7 Lab Instructions
+
+Henry R. Kenyon
+SYS 140
+Chapter 7 Lab
+Oct. 5th, 2020
+
+Objective:
+In this lab, you will obtain some additional knowledge on storage technology, and the
+associated differences.  You will need to refer to your journal notes for this assignment.
+
+Questions:
+
+** 1.   Please provide some (at least three) of the details of the disk drive in your
+computer, and explain what these details mean.  You will have to find the disk
+drive in your computer, and you may have to research that particular model on the
+Internet. **
+
+* 256GB SSD, (256GBs of space on the Solid State Drive)
+ *2a drive (it is taller and thinner) 
+* mSTAT interface (7+17 pin connector) 
+
+(3 points)
+
+** 2.   As it refers to hard disk drives:  what is a track, cylinder, sector, and cluster? (2
+points) **
+
+Track: Circular path on the surface of a disk where information is stored.
+Cylinder: The sum total of every track. There is a top and bottom track. 
+Sector: Segment of a track on a HDD. There are tracks on sectors. 
+Cluster: Allocation system. Used to prevent overhead.
+
+** 3.   Some disk drives have cache.  What is the reason for this? (1 point) **
+* Some disk drives have cache to use that to their advantage so that the drive can have faster processing speeds. This also makes the drives more efficient. The buffer additionally, allows for more data to be stored and sent to the machine quicker.
+
+** 4.   Go to Newegg.com and look up some of the internal drives offered by Western
+Digital. Pick 3 SATA models and describe the specifications of the model you
+selected.  (2 points per model) **
+
+a.   What type of drive is it?: 3D NAND SATA SSD (SSD)
+b.   What is the capacity?: 2TB
+c.   What is the speed?: 530 MB/ps
+d.   How much cache does the drive have?: N/A
+
+a.   What type of drive is it?: SAMSUNG 860 EVO Series (SSD)
+b.   What is the capacity?: 1TB
+c.   What is the speed?: 550 MB/ps
+d.   How much cache does the drive have?: N/A
+
+a.   What type of drive is it?: Seagate BarraCuda ST2000DM008 (SATA 6GN/ps) (HHD)
+b.   What is the capacity? 2TB
+c.   What is the speed? 110MB/ps
+d.   How much cache does the drive have? 256mb
+
+** 5.   What is an SSD Drive?  What are the advantages of using an SSD Disk Drive?
+Compare and contrast 2 models from separate manufacturers (one from each of
+similar size).  Make sure you do a feature-to-feature comparison using drives of
+the same size. (4 points) **
+
+a.   What type of drive is it?: SAMSUNG 860 EVO Series (SSD)
+b.   What is the capacity?: 1TB
+c.   What is the speed?: 550 MB/ps
+d.   How much cache does the drive have?: N/A
+
+a.   What type of drive is it?: ADATA Ultimate SU800
+b.   What is the capacity?: 1TB
+c.   What is the speed?: 560 MB/ps
+d.   How much cache does the drive have?: N/A
+
+* A Solid State Drive is a hard drive that can store data using chipsets rather than using a spinning disk. 
+* It is much easier for you to access/store information and helps prevent one of the most common errors in hard drive history (the read/write head) scratching the disk and making the data on the disk no-longer accessible. 
+* I noticed that both of these drives have similar speeds in terms of read/write. 
+* They are both SSD drives that do not have any cache. 
+* The Samsung drive has 500,000 hours less in the MTBF time than the ADATA drive does, making the ADATA drive more reliable and less prone to early failure. 
+
+
+Some examples of features are speed, storage capacity (aka size of the drive), etc. 
+Refer to your Notes from the SSD drive video to refresh on features of an SSD
+Drive.
+
+** 6.   There are numerous Personal Cloud Solutions (Dropbox, Google Drive, available
+to provide various amounts of disk storage to the “world”.  Briefly explain the
+advantages / disadvantages of using cloud storage.  Describe two personal cloud
+solutions after a brief investigation. (4 points) **
+
+- One advantage of using cloud services allows you to store your personal information online and to save space on your hard drive. 
+- Your data is secured on a safe cloud storage where it most likely will not be altered. 
+- You save space
+- You can store more photos/videos
+- You could lose access to the service.
+- Lost password
+- 2 way-authentication failure 
+
+** 7.   Briefly describe the difference between SAN and NAS. (1 point) **
+
+SAN: Storage Area Network (High Speed Network, Block Level Storage)
+More Complex
+Harder to manage
+More expensive 
+
+NAS: Network Attached Storage (File Storage for multiple users)
+Can be accessed through an ethernet connection.
+Easier to set-up and can only be accessed through an ethernet connection. 
+
+** 8.   Explain fragmentation / defragmentation as it pertains to disk drives. (1 point) **
+
+- Fragmentation
+Breaks the pieces apart 
+- Defragmentation
+Pieces information together for the hard drive 
+Putting the files closer together on the drive 
+
+
+
