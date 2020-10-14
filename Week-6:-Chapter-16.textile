@@ -33,7 +33,7 @@ Sept. 28th, 2020
 ** FAT, FAT32, ExFAT, NTFS, HFS, NFS, and etc....
 - Hardware
 * There are many different parts that make up a computer
-** iPhone 12
+* RAM, Hard Drives, Battery, CPU, GPU, and et....
 
  - Drivers
 * It is essential that while you have hardware connected that you have the right functioning drivers that will accompany the OS with the hardware. Usually Windows will install drivers it think should work with the program but, sometimes you will have to install third party drivers. 
