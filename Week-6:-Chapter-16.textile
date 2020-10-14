@@ -20,17 +20,20 @@ Sept. 28th, 2020
 
 **Questions/New Knowledge**
 
-**Chapter Notes**
--Advanced Windows
+**Chapter Notes - Advanced Windows**
+
 - Preinstalled Windows 
+
 ** There are different types of installations: versions, unattached installation, external installation, clean installation, etc...
 ** Windows Upgrade Advisor: Important to use 
 ** Easy transfer and USMT 
 ** Compatible Mode 
 ** It is essential to know that while you're planning drive space, you need to make sure that you partition is set the way that you think will best benefit your use of the computer. 
 *** There are different types of formations/partitions and depending on the condition/use of your computer. You could choose a traditional or a quick partition and that changes how much space is going to be on the computer. There are some other partitions such as: basic, primary, and extended. 
+
 - There are different types of file systems 
-** FAT, FAT32, ExFAT, NTFS, HFS, NFS, and etc....
+* FAT, FAT32, ExFAT, NTFS, HFS, NFS, and etc....
+
 - Hardware
 * There are many different parts that make up a computer
 * RAM, Hard Drives, Battery, CPU, GPU, and et....
@@ -39,7 +42,6 @@ Sept. 28th, 2020
 * It is essential that while you have hardware connected that you have the right functioning drivers that will accompany the OS with the hardware. Usually Windows will install drivers it think should work with the program but, sometimes you will have to install third party drivers. 
 
  - Backing up before an OS Installation 
-
 * While updating your computer is important to maintain good processing and functionality. It is also important to note that you should have a backup of your content so that if something was to happen during the update. You can safely recover any information that could get lost, erased, or fragmented during the update. 
 
  - Installation/Upgrade of Windows 
