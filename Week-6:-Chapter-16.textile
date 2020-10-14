@@ -22,13 +22,22 @@ Sept. 28th, 2020
 
 **Chapter Notes**
 -Advanced Windows
-* Preinstalled Windows 
+- Preinstalled Windows 
 ** There are different types of installations: versions, unattached installation, external installation, clean installation, etc...
 ** Windows Upgrade Advisor: Important to use 
 ** Easy transfer and USMT 
 ** Compatible Mode 
 ** It is essential to know that while you're planning drive space, you need to make sure that you partition is set the way that you think will best benefit your use of the computer. 
 *** There are different types of formations/partitions and depending on the condition/use of your computer. You could choose a traditional or a quick partition and that changes how much space is going to be on the computer. There are some other partitions such as: basic, primary, and extended. 
-* There are different types of file systems 
+- There are different types of file systems 
 ** FAT, FAT32, ExFAT, NTFS, HFS, NFS, and etc....
+- Hardware
+* There are many different parts that make up a computer
+** iPhone 12
+
+- Drivers
+- Backing up before an OS Installation 
+- Installation/Upgrade of Windows 
+- Corporate Windows Deployment 
+- Configuring Windows 
 
