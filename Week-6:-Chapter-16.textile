@@ -43,6 +43,11 @@ Sept. 28th, 2020
 * While updating your computer is important to maintain good processing and functionality. It is also important to note that you should have a backup of your content so that if something was to happen during the update. You can safely recover any information that could get lost, erased, or fragmented during the update. 
 
  - Installation/Upgrade of Windows 
+* There are different formats that windows can come on your device. It can come in: CD, USB, External, or an internal installation. There is a file associated with the installation of Windows that is in an ISO format. 
+
  - Corporate Windows Deployment 
+* There are policies/restrictions that an organization can set on devices that are going to be used under their company. Such as Champlain College permits users from disabling Windows Defender on student issued computers. This can cause issues when students are trying to run software for their classes that is essential for their coursework. 
+
   - Configuring Windows 
+* There are so many hidden settings/policies that appear when starting Windows. Aside from the initial set-up of a computer. There are many other settings that a user can change. 
 
