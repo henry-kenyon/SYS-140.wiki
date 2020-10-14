@@ -3,8 +3,8 @@ SYS 140-51
 David Ginter
 Sept. 28th, 2020
 
-**Summary**
-
+**Summary:**
+* This week we focused on the Windows operating system. We learn about the hardware involved to run a fast and efficient computer. There are different build types of different types of operational use. We learned how to use Win10XPE to make a recovery file of our operating system. We also learned basic windows operating functions. 
 
 **In-Class Notes**
 
