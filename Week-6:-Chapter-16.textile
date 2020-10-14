@@ -36,7 +36,9 @@ Sept. 28th, 2020
 ** iPhone 12
 
 - Drivers
+* It is essential that while you have hardware connected that you have the right functioning drivers that will accompany the OS with the hardware. Usually Windows will install drivers it think should work with the program but, sometimes you will have to install third party drivers. 
 - Backing up before an OS Installation 
+* While updating your computer is important to maintain good processing and functionality. It is also important to note that you should have a backup of your content so that if something was to happen during the update. You can safely recover any information that could get lost, erased, or fragmented during the update. 
 - Installation/Upgrade of Windows 
 - Corporate Windows Deployment 
 - Configuring Windows 
