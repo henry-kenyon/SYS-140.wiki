@@ -6,10 +6,12 @@ I am constantly running virtual machines, remote desktop connections, and forens
 
 **2. Complete the table below with your quote.**
 
-| Computer Component  | Quantity | Price | Rationale for Component |
-| -------------- | ------------ | ----------- | ----------- |
-**| SSD Drive |** 1TB PCI-Express | 1 | | $119.99   | This hard drive is important to ensure that there is enough storage on my computer so I can store my labs/schoolwork on my computer. 
-**| RAM: CORSAIR DDR4  |** 16GB   | $64.99  | 2 |  32GBs of RAM is important so that I can run as many processes as I need for my classwork without having my computer start to crash applications. I want to be able to run my virtual machines and other important processes.
-**| Processor  |** Intel Core i9: 8 core 3.6GHz  | $379.99 | 1 | The reason to have an Intel i9 is important so that my computer can handle the processes I will be executing for my classes.
-**| Motherboard  |** ASUS AM4 TUF  | $161.49 |  1   |  This motherboard is important as it would accommodate the parts that I listed previously. This motherboard also makes it so I am left with many USB ports so that I can connect my external gaming devices.    |
-**| Total Cost: $791.45  |**
+| SSD Drive | 1TB PCI-Express | 1 | | $119.99   | This hard drive is important to ensure that there is enough storage on my computer so I can store my labs/schoolwork on my computer. 
+
+| RAM: CORSAIR DDR4  | 16GB   | $64.99  | 2 |  32GBs of RAM is important so that I can run as many processes as I need for my classwork without having my computer start to crash applications. I want to be able to run my virtual machines and other important processes.
+
+| Processor  | Intel Core i9: 8 core 3.6GHz  | $379.99 | 1 | The reason to have an Intel i9 is important so that my computer can handle the processes I will be executing for my classes.
+
+| Motherboard  | ASUS AM4 TUF  | $161.49 |  1   |  This motherboard is important as it would accommodate the parts that I listed previously. This motherboard also makes it so I am left with many USB ports so that I can connect my external gaming devices.    |
+
+| Total Cost: $791.45  |
