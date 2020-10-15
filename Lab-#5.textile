@@ -1,0 +1,15 @@
+Assignment: Week 6 - PC Purchase
+
+**1. Briefly describe the activities you perform frequently on your computer that is important for having a fast and functional system.  The description should be relevant to respond below.**
+
+I am constantly running virtual machines, remote desktop connections, and forensic software. It is essential that I have the processor power and RAM in my computer to be able to perform all of the necessary tasks. The computer that I am using is a 10th Generation i7 Intel processor that is accompanied by 32GBs of RAM. These components allow for me to comfortably use my software without system errors or interruptions. 
+
+**2. Complete the table below with your quote.**
+
+| Computer Component  | Quantity | Price | Rationale for Component |
+| -------------- | ------------ | ----------- | ----------- |
+**| SSD Drive |** 1TB PCI-Express | 1 | | $119.99   | This hard drive is important to ensure that there is enough storage on my computer so I can store my labs/schoolwork on my computer. 
+**| RAM: CORSAIR DDR4  |** 16GB   | $64.99  | 2 |  32GBs of RAM is important so that I can run as many processes as I need for my classwork without having my computer start to crash applications. I want to be able to run my virtual machines and other important processes.
+**| Processor  |** Intel Core i9: 8 core 3.6GHz  | $379.99 | 1 | The reason to have an Intel i9 is important so that my computer can handle the processes I will be executing for my classes.
+**| Motherboard  |** ASUS AM4 TUF  | $161.49 |  1   |  This motherboard is important as it would accommodate the parts that I listed previously. This motherboard also makes it so I am left with many USB ports so that I can connect my external gaming devices.    |
+**| Total Cost: $791.45  |**
