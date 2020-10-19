@@ -1,0 +1,13 @@
+Henry R. Kenyon
+
+David Ginter
+
+SYS 140: System Fundamentals 
+
+October 19th, 2020
+
+                                                            Creating A Recovery Disk
+
+I was attempting to complete the System Fundamentals Lab #6A: Creating A Recovery Disk. I was unable to complete the Lab due to the application: Win10XPE not allowing me to have system administration. The Windows Defender Application that is installed on my computer was not allowing me to run the processes I need to. The VM that I was running was blocking the program from executing the necessary processes for me to make the recovery disk due to there being a potential torgen in the software. I have attached below in this document a screenshot of the error that I am getting within the Win10XPE application. I am getting the string “DIRMove - Failed to move directory…]. The application proceeded to then halt the process of creating the recovery disk and with every attempt I made to fix this error. I was presented with the same screen. 
+
+(The picture is located in the Google Doc that I submitted on Canvas)
