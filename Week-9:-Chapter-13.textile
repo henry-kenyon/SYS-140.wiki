@@ -1,0 +1,39 @@
+Henry R. Kenyon
+SYS 140: System Fundamentals
+David Ginter
+November 9th, 2020
+
+**Chapter 13 Questions**
+
+
+**Networking Overview**
+
+Networking is all all around us and it is not exclusive to the online world. When you're networking online, that is when two or more computers have the ability to communicate with each other and share resources. There are different networks such as: PAN, LAN, WAN, MAN, WLAN, WWAN, and WMN. Each of these networks has a different purpose of use and all have differences. 
+
+**Network Topologies**
+
+While networking can happen in many different functions there are many ways that networks can share/send/receive traffic: Star, Extended-Star, Hierarchal, Ring, Bus, and Mesh Topologies. These set-ups allow for networks to share information. Sometimes traffic goes through another computer to get the packets you're requesting while other times it goes directly through a server. Ethernet star technology is another way for computers to communicate. Instead of a wireless signal, computers are hard-wired into each other so that data exchange can occur on a faster scale. 
+
+**The OSI Model**
+
+The OSI model is a standard for network exchange. This model puts together how data is converted/exchanged, how network devices that speak different languages communicate with each other, and how other devices generally communicate with each other. There are 7 steps in the OSI model: Physical, Data link, Network, Transport, Session, Presentation, and Application. There are many layers apart of this model. 
+
+**The TCP/IP Model**
+
+A networking protocol is a data communication language. Transmission Control Protocol and Internet protocol work closely together in exchanging data across various networks. This is the most modern form of data exchange that is used today. Most companies and home tend to use this as their standard internet exchanging system. There are network devices, Wireless routers, Switch/Access points, and internet hubs that work together. 
+
+
+**Network Addressing**
+
+Usually network adapters (the part in your device that allows for network connectivity) has an IP address and a MAC address. These are two different addresses that are assigned to the network adapter. The MAC address is a 48-bit unique number that is burned into the chip that is located in the NIC that is a hexadecimal number. IP addresses are essential when networking as it allows that data packets to know where they are coming from and where the destination would be. 
+
+**More IPv4 Addressing**
+
+The IP address can be broken down into two major parts. The network number and the host address. There are three major classes in IP addressing. A, B, C. For example, with a C class IP address, the first 3 bits represent the network address while the last bit represents the host address.
+
+**Network Troubleshooting**
+
+One of the easiest ways to see if your computer is connected to the internet is to run a ping command. This allows the computer to try and communicate with another IP address, exchange data packets, and see if the device is online. You could also use the IPconfig command to get essential networking information such as IPv4, Static IP, MAC address, and see either it is a wired or wireless connection.
+
+
+
