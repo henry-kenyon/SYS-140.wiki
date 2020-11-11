@@ -1,0 +1,44 @@
+Henry R. Kenyon
+SYS 140: System Fundamentals
+David Ginter
+November 10th, 2020
+
+**Scripting Overview**
+
+
+
+**Command Prompt Overview**
+
+
+
+**Command Prompt Basics**
+
+
+
+**Moving Around From A Command Prompt**
+
+
+
+**The MD and RD Commands**
+
+
+
+**Two Useful Commands: Del and Type**
+
+
+
+**Copying Files**
+
+
+
+**The Attrib Command**
+
+
+
+**Why Learn Commands?**
+
+
+
+**Powershell**
+
+
