@@ -7,6 +7,8 @@ December 2nd, 2020
 
 **Internet Security**
 
+No devices should connect to the internet without have an anti-virus/anti-malware software installed to protect their system from unwanted attacks. You should always pay attention to the security risks that the anti-virus software on your computer warns you about. If something you haven't seen pops up. You should record the data, take a screenshot, and research it. Lack of money is not an excuse for not having anti-virus software installed. Many operating systems have anti-virus software pre-installed with the OS that the user can use for free (such as Microsoft Defender). 
+
 **Malware Removal**
 
 Malware can be diagnosed within a system. Some of the symptoms include: slowing down of a device, crashing, unintended locking, applications might not behave normally, you could experience disappearing of files, file permission changes, constant storage device activity or heavy usage of the CPU, or higher than usual network activity. 
