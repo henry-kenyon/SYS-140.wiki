@@ -13,45 +13,50 @@ A security policy usually consists of one or two documents that provide rules an
 
 **Physical Security**
 
+Typical security usually includes door locks, cipher locks, keys, locks, smart cards, guards, and fences. Most companies when it comes to securing their physical computers tend to use smart cards as they have an access point which can control who has access to the room. This makes it easy for companies to grant/revoke access to any given employee/user. There are other cards such as: RFID, Key Fobs, and badge readers. Some companies could also implement biometric locks, and usb locks. 
+
 
 
 **Logical Security**
 
+This type of security usually uses software for protection. Some of these protection methods include: anti-virus/anti-malware, firewall/software firewalls, user-authentication, directory permissions, VPN, Data Loss Prevention, disabling ports, access control lists, port security, email filtering, and much more. If an employer was able to implement both physical and logical security into their work policy for their electronics. I believe that it would make the workplace a much more secure and protected place. 
 
 
 **Security Threats and Vulnerabilities**
 
+There are several primary threats that exist. Malware, Social Engineering, Security Attacks, and Phishing attacks are very common in the workplace. Malware is a software code that is designed to damage a computer. Social Engineering involves tricking people into giving someone their private information, sometimes without them knowing it is an illegitimate request. Security attacks can come from both outside and within a corporate network. Phishing attacks which are similar to social engineering attacks involves recreating webpages/emails that look to be coming from a reputable source and then asking the user to enter confidential information (most times the user is not aware that the requests are not verified and real). 
 
 
 **Social Engineering**
 
-
+Social Engineering involves tricking people into giving someone their private information, sometimes without them knowing it is an illegitimate request. This can occur not only on computers but over the phone. The attacker is most times trying to acquire information on the employee and the company. Shoulder surfing is when someone is peaking over the shoulder of someone else and watching them enter private information. This type of attack can sometimes go unnoticed and can be very dangerous. 
 
 **Phishing**
 
-
+Phishing attacks which are similar to social engineering attacks involves recreating webpages/emails that look to be coming from a reputable source and then asking the user to enter confidential information (most times the user is not aware that the requests are not verified and real). These type of attacks target for confidential information, such as: social security numbers, credit/debit card numbers, addresses, phone numbers, bank account numbers, and much more. 
 
 **Security Attacks**
 
-
+Security attacks can come from both outside and within a corporate network. Some different type of attacks include: dDos, man in the middle, TCP-IP, Bonet, brute force, backdoor, access, replay, rainbow table, smurf, spoofing, zero day, and zombie. There are many more methods that are being found each day. These type of attacks can also go unnoticed but can cause a lot of harm to a computer and the valuable information that is stored on the drive. 
 
 **Share Permissions**
 
-
+Shared permissions provide and/or limit access to information across a network. This is the only way to secure FAT16 and FAT 32 drives. You can add/revoke users using the directory to let them gain/lose access to network drives. 
 
 **NTFS Permissions**
 
-
+NTFS Permissions provide more tighter control over share permissions. The only downfall is that these permissions can only be used on BTFS formatted drives. 
 
 **Introduction section (right below the orange header)**
 
-
+This chapter is covering security vocabulary and terminology that all technicians should be aware of. It is important to cover security and know how to implement it so that users and companies can keep their electronic data/computers safe from attacks. 
 
 **Backup/Restore**
 
-
+One easy and often overlooked way of preventing data loss would be to do backups of the drives on your network so that if a drive becomes corrupted/lost that a user can restore a copy of the image that was taken before the data loss had occurred. It is recommended that a company have a regular back-up schedule implemented so that it occurs in the background and isn't forgotten. Local storage has the advantage of being controlled and who can have access. You often times have more security. Cloud storage is convenient and oftentimes can be free but the downfall is the lack of security. 
 
 **Account Recovery Options**
 
+Whenever you have a disaster and the information on a drive is loss it is important/recommended that a user implements an image recover of the drive (assuming they have a back-up). This process can be very time consuming. Some things to write down/remember would be the domain name, computer make/model/year/etc., ip addresses/names, firewall rules, BIOS information, etc.. Bitlocker encrypted an entire drive including the operating system. Mobile devices support full encryption of their drives, and NTFS drives use a system called EFS which is encrypting file system which automatically encrypts the entire drive. 
 
 
