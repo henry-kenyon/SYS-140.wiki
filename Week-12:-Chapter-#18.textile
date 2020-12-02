@@ -48,3 +48,9 @@ Corporate employees tend to work from home and tend to travel. Companies tend to
 **Wireless Network Security Overview**
 
 WLAN's are more secure today then when they were first released in the 1990's. Wireless Access Points are important to spread the wireless connection and are usually mounted on the ceiling. When WLAN was first released, many people did not change the default credentials which posed a security risk. People would have able to infiltrate those systems easily if users did not customize those systems. There is a lot of network equipment that can be used to extend/protect networks. Data is transmitted through the air. Every frame includes a source MAC address. 
+
+**Guided Reading Questions**
+
+*Based on what you’ve learned about processes and how programs are managed in memory, is it a good idea or bad idea to restart a computer after a suspected infection?*
+
+
