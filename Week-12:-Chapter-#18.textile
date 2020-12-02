@@ -53,4 +53,14 @@ WLAN's are more secure today then when they were first released in the 1990's. W
 
 *Based on what you’ve learned about processes and how programs are managed in memory, is it a good idea or bad idea to restart a computer after a suspected infection?*
 
+I feel that it would not be a good idea to restart a computer if there is a suspected infection because you could lose valuable information related to the infection. You should turn off the network driver so the computer can't communicate with other devices on the network and then begin to research more about the infection and what caused it so that when you reimagined the machine. You can prevent the infection from happening again. 
+
+**What is the native antivirus tool for Windows?  How does it compare to other antivirus products?**
+
+The native antivirus tool that is pre-installed with windows is called "Windows Defender". I have used it for quite a while and would say it is better than most of the third-party anti-virus software that is on the market. It is more tied into the OS and can prevent a virus from spreading by quickly addressing its presence. 
+
+**What governs who you should contact in case of a malware infection in an organization?**
+
+Companies should have a security policy in place that the employees are made aware of. If there is an employee that is suspicious of a possible attack. They should: turn off the network drivers, turn off the back-up, and contact the person identified in the security policy for the organization. 
+
 
