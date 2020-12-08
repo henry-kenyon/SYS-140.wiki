@@ -1,1 +1,18 @@
 Henry R. Kenyon 
+Sys 140: System Fundamentals
+David Ginter
+December 8th, 2020
+
+**Linex Command-Line Lab**
+
+**Troubles/Problems**
+I found that the lab was moving very smoothly for me. Something that I ran into where I was troubled for a bit was getting the "/root" line to work for me. I had to ask my peer Parker how to make it so when I used the "sudo" command alongside the "echo" command that I had the right permissions as I was getting a permissions error whenever I tried to run the command. I also had to make sure that my user on the computer was in the right group so that I had those permissions working in my favor as well. 
+
+**Man**
+The "man" command in Linux allows the user to review the systems reference manuals. This lets the user view how to use certain programs/commands that are available in the Linux command GUI. For example, you could type "man echo" and this would explain how the echo command would work. Another example would be "man top" which tells you how the top program runs (shows live stats of processes such as the CPU, network activity, etc.)
+
+**Sudo**
+The "sudo" command in Linux allows the user to essentially runs commands as the "root user" who has administrative permissions. You are basically running commands as another user if you're not the root user of the computer. It allows you to override your current permissions and have greater control over the command line. Something that I learned while trying to use this command was that you need to enter "sudo -i" in order to enter the "root" function in the command-line. An example of using the command would be "sudo echo "hello" > /root/root.txt" which is echoing what you type in the command line in the parentheses and then exporting that information into the root user's directory and creating a text file called "root" with the txt extension. 
+
+**Grep**
+The "grep" command in Linux allows the user to the user to highlight a certain word within another command. An example of this would be "echo "hello, my name is Henry and I am a first-year digital forensics major at Champlain College | grep Henry" and it would highlight my name following the execution of the line. 
