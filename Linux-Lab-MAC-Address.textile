@@ -1,0 +1,20 @@
+Henry R. Kenyon
+SYS 140: System Fundamentals
+David Ginter
+December 8th, 2020
+
+**Linux Lab: Changing The MAC Address**
+
+I did not have any problems while I was doing this lab. I thought that this content was very interesting to learn and I have never previously used Linux prior to taking this course. I liked getting to learn a bit about the operating system and I want to try and incorporate this OS into my daily routine. 
+
+**How to install programs from a command-line terminal in Linux**
+
+The user needs to enter "sudo apt install xxxx (replace the xxxx with the name of the software you're trying to install.
+
+
+**How to use the macchanger command**
+
+When using the macchanger command. The user is going to need to run the command "IP addr" this is going to give the user the name of their system's network adapter and their MAC address. The user should then run the command "sudo macchanger -m XX:XX:XX:YY:YY:YY. The user would then change the XX:XX:XX to an OUI of their choice and then change the YY:YY:YY to "de:fa:ce". 
+
+
+
