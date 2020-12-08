@@ -3,7 +3,7 @@ Sys 140: System Fundamentals
 David Ginter
 December 8th, 2020
 
-**Linex Command-Line Lab**
+**Linux Command-Line Lab**
 
 **Troubles/Problems**
 I found that the lab was moving very smoothly for me. Something that I ran into where I was troubled for a bit was getting the "/root" line to work for me. I had to ask my peer Parker how to make it so when I used the "sudo" command alongside the "echo" command that I had the right permissions as I was getting a permissions error whenever I tried to run the command. I also had to make sure that my user on the computer was in the right group so that I had those permissions working in my favor as well. 
